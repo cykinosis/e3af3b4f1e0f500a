@@ -1,0 +1,5 @@
+Player URL:
+https://cykinosis.github.io/player/?list=https://raw.githubusercontent.com/cykinosis/e3af3b4f1e0f500a/refs/heads/master/github_master.m3u8
+
+Direct Playlist URL:
+https://raw.githubusercontent.com/cykinosis/e3af3b4f1e0f500a/refs/heads/master/github_master.m3u8
